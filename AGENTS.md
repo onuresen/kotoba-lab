@@ -1,5 +1,13 @@
 # Kotoba Lab agent guide
 
+## Work on `main`
+
+- Commit and push straight to `main`. No session branches, no pull requests.
+- This also holds for cloud sessions and worktrees that start on another branch. Push them with `git push origin HEAD:main`.
+- Before each push, run `git pull --rebase origin main`. If it conflicts, keep both sides' work. Never force-push.
+- Use a branch only when Onur asks for one. If a change looks risky, say so before you start.
+- A push to `main` updates the live site. Run `npm test` first.
+
 ## Current release and backlog
 
 - **v10.49.2 current.** The version now shows at the foot of Settings
